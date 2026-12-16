@@ -59,6 +59,7 @@ export function Explorer({
   const [timeWindow, setTimeWindow] = useState<TimeWindow>("qualquer");
   const [tags, setTags] = useState<string[]>([]);
   const [query, setQuery] = useState("");
+  const [city, setCity] = useState("Londrina");
   const [originKey, setOriginKey] = useState("centro");
   const [gps, setGps] = useState<Origin | null>(null);
   const [gpsMessage, setGpsMessage] = useState<string | null>(null);
@@ -69,23 +70,37 @@ export function Explorer({
     return () => window.clearInterval(id);
   }, []);
 
-  const neighborhoods = useMemo(() => {
-    return [...new Set(places.map((place) => place.neighborhood))].sort((a, b) =>
+  const cities = useMemo(() => {
+    return [...new Set(places.map((place) => place.city))].sort((a, b) =>
       a.localeCompare(b, "pt-BR"),
     );
   }, [places]);
 
+  const neighborhoods = useMemo(() => {
+    const scoped = city === "todas" ? places : places.filter((place) => place.city === city);
+    return [...new Set(scoped.map((place) => place.neighborhood))].sort((a, b) =>
+      a.localeCompare(b, "pt-BR"),
+    );
+  }, [places, city]);
+
   const origin = useMemo<Origin>(() => {
     if (originKey === "gps" && gps) return gps;
     if (originKey !== "centro" && originKey !== "gps") {
-      const group = places.filter((place) => place.neighborhood === originKey);
+      const group = places.filter(
+        (place) =>
+          place.neighborhood === originKey && (city === "todas" || place.city === city),
+      );
       const point = centroid(group);
       if (point) {
         return { ...point, label: originKey };
       }
     }
+    if (city !== "todas" && city !== "Londrina") {
+      const point = centroid(places.filter((place) => place.city === city));
+      if (point) return { ...point, label: `centro de ${city}` };
+    }
     return center;
-  }, [originKey, gps, places, center]);
+  }, [originKey, gps, places, center, city]);
 
   const { rows, unconfirmed } = useMemo(
     () =>
@@ -99,8 +114,9 @@ export function Explorer({
         window: timeWindow,
         tags,
         query,
+        city,
       }),
-    [places, origin, now, mode, selectedDate, type, timeWindow, tags, query],
+    [places, origin, now, mode, selectedDate, type, timeWindow, tags, query, city],
   );
 
   const today = zonedParts(now);
@@ -197,8 +213,8 @@ export function Explorer({
           Onde é a próxima celebração?
         </h1>
         <p className="mt-4 max-w-2xl text-xl text-gold-bright">
-          Missa, confissão e adoração em paróquias e capelas, da que começa
-          primeiro para a mais distante. A localização fica só neste aparelho.
+          Missa, confissão e adoração nas 84 paróquias da Arquidiocese, da que
+          começa primeiro para a mais distante. A localização fica só neste aparelho.
         </p>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">
           <button
@@ -330,6 +346,24 @@ export function Explorer({
           ))}
         </div>
         <label className="grid gap-1 font-bold">
+          Cidade
+          <select
+            value={city}
+            onChange={(event) => {
+              setCity(event.target.value);
+              setOriginKey("centro");
+            }}
+            className="min-h-14 rounded-2xl border border-line bg-white px-4 text-lg font-normal"
+          >
+            <option value="todas">Todas as cidades da Arquidiocese</option>
+            {cities.map((item) => (
+              <option key={item} value={item}>
+                {item}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label className="grid gap-1 font-bold">
           Buscar nome, bairro ou endereço
           <input
             value={query}
@@ -403,7 +437,7 @@ export function Explorer({
                           </p>
                           <p className="mt-2 font-serif text-3xl text-navy">{row.place.name}</p>
                           <p className="text-muted">
-                            {row.place.neighborhood}
+                            {row.place.neighborhood} · {row.place.city}
                             {row.schedule.notes ? ` · ${row.schedule.notes}` : ""}
                           </p>
                         </div>
@@ -430,7 +464,7 @@ export function Explorer({
                     >
                       <p className="font-serif text-3xl text-navy">{item.place.name}</p>
                       <p className="text-muted">
-                        {item.place.neighborhood} · {formatKm(item.distanceKm)} · a confirmar
+                        {item.place.neighborhood} · {item.place.city} · {formatKm(item.distanceKm)} · a confirmar
                       </p>
                     </Link>
                   </li>

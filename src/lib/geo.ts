@@ -36,3 +36,9 @@ export function telHref(phone: string): string {
   const withCountry = digits.startsWith("55") ? digits : `55${digits}`;
   return `tel:+${withCountry}`;
 }
+
+export function whatsappHref(phone: string): string {
+  const digits = phone.replace(/\D/g, "");
+  const withCountry = digits.startsWith("55") ? digits : `55${digits}`;
+  return `https://wa.me/${withCountry}`;
+}

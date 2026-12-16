@@ -32,8 +32,15 @@ npm run build
 
 ## Banco
 
-1. No SQL Editor do Supabase, execute `supabase/migrations/0001_init.sql`.
-2. Em seguida execute `supabase/seed.sql`.
+A Arquidiocese tem 84 paróquias, em 16 municípios. O arquivo local também guarda a Capela São Cristóvão, que já tinha horário publicado. Horário sem fonte continua `a_confirmar`.
+
+No SQL Editor, nesta ordem:
+
+1. `supabase/migrations/0001_init.sql` (se ainda não rodou)
+2. `supabase/migrations/0002_contacts_and_bounds.sql`
+3. `supabase/seed.sql`
+
+O seed faz upsert pelo slug e pode ser executado de novo.
 
 A migração liga RLS: qualquer pessoa lê paróquias e horários; a tabela `suggestions` só aceita inserção. Não há leitura pública das sugestões.
 

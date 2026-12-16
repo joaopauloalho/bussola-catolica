@@ -29,8 +29,11 @@ const placeRows = catalog.places
       sql(place.geoPrecision),
       sql(place.geoNote),
       sql(place.phone),
+      sql(place.whatsapp),
       sql(place.website),
       sql(place.instagram),
+      sql(place.facebook),
+      sql(place.pastor),
       tags(place.tags),
       sql(place.sourceUrl),
       sql(place.sourceLabel),
@@ -54,7 +57,7 @@ begin;
 
 insert into public.places (
   slug, name, kind, address, neighborhood, city, state, postal_code,
-  lat, lng, geo_precision, geo_note, phone, website, instagram, tags,
+  lat, lng, geo_precision, geo_note, phone, whatsapp, website, instagram, facebook, pastor, tags,
   source_url, source_label, schedule_status, last_confirmed_at, notes
 ) values
 ${placeRows}
@@ -71,8 +74,11 @@ on conflict (slug) do update set
   geo_precision = excluded.geo_precision,
   geo_note = excluded.geo_note,
   phone = excluded.phone,
+  whatsapp = excluded.whatsapp,
   website = excluded.website,
   instagram = excluded.instagram,
+  facebook = excluded.facebook,
+  pastor = excluded.pastor,
   tags = excluded.tags,
   source_url = excluded.source_url,
   source_label = excluded.source_label,

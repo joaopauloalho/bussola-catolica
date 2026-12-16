@@ -58,8 +58,11 @@ function asPlace(row: Record<string, unknown>): Place | null {
     geoPrecision: precision === "edificio" ? "edificio" : "via",
     geoNote: row.geo_note ? String(row.geo_note) : null,
     phone: row.phone ? String(row.phone) : null,
+    whatsapp: row.whatsapp ? String(row.whatsapp) : null,
     website: row.website ? String(row.website) : null,
     instagram: row.instagram ? String(row.instagram) : null,
+    facebook: row.facebook ? String(row.facebook) : null,
+    pastor: row.pastor ? String(row.pastor) : null,
     tags: Array.isArray(row.tags) ? row.tags.map(String) : [],
     sourceUrl: String(row.source_url ?? ""),
     sourceLabel: String(row.source_label ?? "Fonte"),
@@ -81,7 +84,7 @@ async function readSupabasePlaces(): Promise<Place[] | null> {
   const { data, error } = await supabase
     .from("places")
     .select(
-      "slug,name,kind,address,neighborhood,city,state,postal_code,lat,lng,geo_precision,geo_note,phone,website,instagram,tags,source_url,source_label,schedule_status,last_confirmed_at,notes,schedules(weekday,starts_at,ends_at,celebration_type,notes,week_of_month)",
+      "slug,name,kind,address,neighborhood,city,state,postal_code,lat,lng,geo_precision,geo_note,phone,whatsapp,website,instagram,facebook,pastor,tags,source_url,source_label,schedule_status,last_confirmed_at,notes,schedules(weekday,starts_at,ends_at,celebration_type,notes,week_of_month)",
     )
     .order("name");
   if (error || !data || data.length === 0) return null;

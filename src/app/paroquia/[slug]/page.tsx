@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { DistanceNote } from "@/components/DistanceNote";
 import { ParishMap } from "@/components/ParishMap";
 import { SuggestionForm } from "@/components/SuggestionForm";
-import { mapsDirectionsUrl, telHref, wazeUrl } from "@/lib/geo";
+import { mapsDirectionsUrl, telHref, wazeUrl, whatsappHref } from "@/lib/geo";
 import {
   KIND_LABEL,
   STATUS_LABEL,
@@ -76,7 +76,7 @@ export default async function ParishPage({
     address: {
       "@type": "PostalAddress",
       streetAddress: place.address,
-      addressLocality: "Londrina",
+      addressLocality: place.city,
       addressRegion: "PR",
       postalCode: place.postalCode ?? undefined,
       addressCountry: "BR",
@@ -88,7 +88,7 @@ export default async function ParishPage({
     },
     telephone: place.phone ?? undefined,
     url: place.website ?? `${siteUrl()}/paroquia/${place.slug}`,
-    sameAs: place.instagram ?? undefined,
+    sameAs: [place.instagram, place.facebook].filter(Boolean),
   };
 
   return (
@@ -104,10 +104,11 @@ export default async function ParishPage({
       </p>
       <header className="grid gap-3">
         <p className="text-sm font-bold uppercase tracking-[0.14em] text-gold">
-          {KIND_LABEL[place.kind]} · {place.neighborhood}
+          {KIND_LABEL[place.kind]} · {place.neighborhood} · {place.city}
         </p>
         <h1 className="font-serif text-5xl text-navy sm:text-6xl">{place.name}</h1>
-        <p className="text-xl">{place.address}{place.postalCode ? ` · CEP ${place.postalCode}` : ""} · Londrina/PR</p>
+        {place.pastor ? <p className="text-xl">Pároco: {place.pastor}</p> : null}
+        <p className="text-xl">{place.address}{place.postalCode ? ` · CEP ${place.postalCode}` : ""} · {place.city}/{place.state}</p>
         <DistanceNote lat={place.lat} lng={place.lng} center={catalog.center} />
         <p>
           <span className="rounded-full bg-navy px-3 py-1 text-sm font-bold text-white">
@@ -143,6 +144,16 @@ export default async function ParishPage({
         {place.phone ? (
           <a className="inline-flex min-h-14 items-center rounded-full border border-line bg-paper px-5 font-bold" href={telHref(place.phone)}>
             Ligar {place.phone}
+          </a>
+        ) : null}
+        {place.whatsapp ? (
+          <a
+            className="inline-flex min-h-14 items-center rounded-full border border-line bg-paper px-5 font-bold"
+            href={whatsappHref(place.whatsapp)}
+            target="_blank"
+            rel="noreferrer"
+          >
+            WhatsApp {place.whatsapp}
           </a>
         ) : null}
       </div>
@@ -243,6 +254,11 @@ export default async function ParishPage({
           {place.instagram ? (
             <a className="font-bold underline" href={place.instagram} target="_blank" rel="noreferrer">
               Instagram
+            </a>
+          ) : null}
+          {place.facebook ? (
+            <a className="font-bold underline" href={place.facebook} target="_blank" rel="noreferrer">
+              Facebook
             </a>
           ) : null}
         </div>
