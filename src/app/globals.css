@@ -11,6 +11,8 @@
   --gold: #7a5b22;
   --gold-bright: #f0d48a;
   --moss: #1c4a38;
+  --font-atkinson: "Atkinson Hyperlegible";
+  --font-cormorant: "Cormorant Garamond";
 }
 
 @theme inline {
