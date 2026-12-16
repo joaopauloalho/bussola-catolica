@@ -467,12 +467,53 @@
       "geoNote": "O ponto é o edifício religioso no OpenStreetMap, na esquina com a Avenida Paris, a poucos metros do endereço oficial da Arquidiocese (Rua Braga, 99).",
       "phone": "(43) 3341-5999",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/paroquiacristoredentorpiza/",
       "tags": [
         "Missa"
       ],
-      "notes": "Endereço e telefone vêm da Arquidiocese. Há posts de redes sociais com horários, mas o número da rua nesses posts (108) não coincide com o da Arquidiocese (99). A grade não foi copiada e está a confirmar. O cadastro da CNBB, conferido em 16/12/2026, traz Rua Braga, 108. A lista da Arquidiocese chegou a publicar o número 99.",
-      "schedules": [],
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/paroquiacristoredentorpiza/. Found via Google. FB: facebook.com/ParoquiaCristoRedentorJdPiza. Post 2026-12-14: new secretaria hours from 16/12 (ter-sex 08-18, almoço 12-13; sáb 08-12). No confession/adoration found.",
+      "schedules": [
+        {
+          "weekday": 3,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "1ª sexta do mês — Sagrado Coração",
+          "weekOfMonth": 1
+        },
+        {
+          "weekday": 6,
+          "time": "10:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "3º sábado — Missa dos Enfermos",
+          "weekOfMonth": 3
+        }
+      ],
       "slug": "cristo-redentor",
       "name": "Paróquia Cristo Redentor",
       "kind": "paroquia",
@@ -481,10 +522,10 @@
       "lat": -23.349014,
       "lng": -51.142192,
       "geoPrecision": "edificio",
-      "sourceUrl": "https://arquidioceselondrina.com.br/paroquias",
-      "sourceLabel": "Diretório de paróquias da Arquidiocese de Londrina",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
+      "sourceUrl": "https://www.instagram.com/paroquiacristoredentorpiza/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
       "pastor": "Pe. André Luis de Oliveira",
       "whatsapp": null,
       "facebook": null
@@ -608,19 +649,76 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3339-8521",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/pjclibertador/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. José Rafael Solano Durán",
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/fbdddeef-7054-4f82-9d88-1d98c53e5479",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Norte. Capelas públicas no cadastro, sem horário publicado nesta ficha: Divino Espírito Santo, Nossa Senhora Aparecida, Santo Expedito. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/pjclibertador/p/DXrLH3Tjg_r/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "parcial",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/pjclibertador/p/DXrLH3Tjg_r/. Pinned carousel (slide 2 read; other slides are community chapels, not read). Batch says 'Centro' but address is Conj. Maria Cecília (matches arquidiocese site). Secretaria from 14/12/2026: ter-sex 8h30-12h e 13h-18h30, sáb 7h30-11h30.",
+      "schedules": [
+        {
+          "weekday": 0,
+          "time": "08:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "18:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 1,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "15:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "06:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "jesus-cristo-operario-e-mae-da-igreja-londrina",
@@ -637,19 +735,134 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3326-4414",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/jesuscristooperariolondrina/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. Cláudio Marinoni, SX",
       "tags": [
-        "Missa"
+        "Missa",
+        "Confissão",
+        "Adoração"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/2f10665a-4149-495c-befe-728d771f78ca",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Norte. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora do Perpétuo Socorro, Santa Luzia, São Domingos, São Francisco, São Judas Tadeu. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/jesuscristooperariolondrina/p/DVMsDufElFy/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/jesuscristooperariolondrina/p/DVMsDufElFy/. Pinned post. Matriz = Comunidade Mãe da Igreja, R. Lázaro José Carias, 376 - Conj. Semíramis. Confession highlight 'Confissão' (89w, ~2025): seg-sex 15h at Secretaria — older than 2025-12? 89w≈mid-2025, included cautiously",
+      "schedules": [
+        {
+          "weekday": 0,
+          "time": "08:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Mãe da Igreja (matriz)",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Santa Luzia",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "São Judas Tadeu",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "São Domingos de Gusmão",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Mãe da Igreja (matriz)",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 1,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Mãe da Igreja, missa e novena de São Guido",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "São Francisco de Assis",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Santa Luzia",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "20:00",
+          "endTime": null,
+          "type": "adoracao",
+          "notes": "4ª sexta-feira do mês, todas as comunidades",
+          "weekOfMonth": 4
+        },
+        {
+          "weekday": 1,
+          "time": "15:00",
+          "endTime": null,
+          "type": "confissao",
+          "notes": "seg-sex, Secretaria, por ordem de chegada (highlight ~2025)",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 2,
+          "time": "15:00",
+          "endTime": null,
+          "type": "confissao",
+          "notes": "seg-sex, Secretaria, por ordem de chegada (highlight ~2025)",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "15:00",
+          "endTime": null,
+          "type": "confissao",
+          "notes": "seg-sex, Secretaria, por ordem de chegada (highlight ~2025)",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "15:00",
+          "endTime": null,
+          "type": "confissao",
+          "notes": "seg-sex, Secretaria, por ordem de chegada (highlight ~2025)",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "15:00",
+          "endTime": null,
+          "type": "confissao",
+          "notes": "seg-sex, Secretaria, por ordem de chegada (highlight ~2025)",
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "city": "Londrina",
@@ -874,7 +1087,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Sul. Capelas públicas no cadastro, sem horário publicado nesta ficha: Mãe Rainha - Estrada de Aldeia - Pitanga I, Maria Rosa Mística, Nossa Senhora Aparecida, Nossa Senhora de Fátima, Nossa Senhora do Carmo, Santo Antônio, São Sebastião. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Sul. Capelas públicas no cadastro, sem horário publicado nesta ficha: Mãe Rainha - Estrada de Aldeia - Pitanga I, Maria Rosa Mística, Nossa Senhora Aparecida, Nossa Senhora de Fátima, Nossa Senhora do Carmo, Santo Antônio, São Sebastião. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -1280,19 +1493,92 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3338-1349",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/pnsboaviagemlondrina/",
       "facebook": null,
       "whatsapp": null,
       "pastor": null,
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/154b17fb-5ed5-49cb-b19c-317dfe48dae4",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Oeste. Capelas públicas no cadastro, sem horário publicado nesta ficha: São Francisco de Assis. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/pnsboaviagemlondrina/p/DJolysTxvOX/ (same image in highlight 'Horários missas')",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/pnsboaviagemlondrina/p/DJolysTxvOX/ (same image in highlight 'Horários missas'). Missionários Redentoristas. Secretaria (highlight 29w): seg/qua/qui/sex 8-12 e 13-17, ter 13-17, sáb 8-12.",
+      "schedules": [
+        {
+          "weekday": 0,
+          "time": "08:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "10:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Com. São Francisco",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz, missa e novena",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Com. São Francisco, missa e novena",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "06:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "3ª sexta do mês — Missa das Rosas",
+          "weekOfMonth": 3
+        }
+      ]
     },
     {
       "slug": "nossa-senhora-da-gloria-londrina",
@@ -1309,7 +1595,7 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3348-6487",
       "website": null,
-      "instagram": "https://www.instagram.com/pnsglorialondrina",
+      "instagram": "https://www.instagram.com/pnsglorialondrina/",
       "facebook": null,
       "whatsapp": null,
       "pastor": null,
@@ -1320,7 +1606,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Norte. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Rainha da Paz. Horários de missa, confissão e adoração a confirmar. Redes conferidas em 16/12/2026. A grade semanal continua a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Norte. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Rainha da Paz. Horários de missa, confissão e adoração a confirmar. Redes conferidas em 16/12/2026. A grade semanal continua a confirmar. Instagram conferido em 16/12/2026 (https://www.instagram.com/pnsglorialondrina/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -1338,19 +1624,86 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3327-3742",
       "website": null,
-      "instagram": "https://www.instagram.com/nossasenhoradaluz_",
+      "instagram": "https://www.instagram.com/nossasenhoradaluz_/",
       "facebook": null,
       "whatsapp": null,
       "pastor": null,
       "tags": [
-        "Missa"
+        "Missa",
+        "Confissão",
+        "Adoração"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/228e7348-7e60-4073-b72d-6dc4b27b2c25",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Oeste. Horários de missa, confissão e adoração a confirmar. Redes conferidas em 16/12/2026. A grade semanal continua a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/nossasenhoradaluz_/p/DdzRgKStUPB/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/nossasenhoradaluz_/p/DdzRgKStUPB/. Fora da grade semanal: domingo: último domingo do mês Missa da Saúde. Pinned post, image read. Secretaria seg-sex 13:30-17:30, sáb 08-12.",
+      "schedules": [
+        {
+          "weekday": 1,
+          "time": "06:45",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "12:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Missa no Setor",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "15:00",
+          "endTime": null,
+          "type": "confissao",
+          "notes": "com adoração e terço",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "15:00",
+          "endTime": null,
+          "type": "adoracao",
+          "notes": "com confissões e terço",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "nossa-senhora-da-paz-londrina",
@@ -1367,7 +1720,7 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3322-4361",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/nossasenhoradapaz_/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. Ildo Borges Valadão",
@@ -1378,7 +1731,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Leste. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Leste. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026 (https://www.instagram.com/nossasenhoradapaz_/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -1396,9 +1749,9 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3338-3554",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/piedadelondrina/",
       "facebook": null,
-      "whatsapp": null,
+      "whatsapp": "(43) 99993-3554",
       "pastor": null,
       "tags": [
         "Missa"
@@ -1407,7 +1760,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Oeste. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Oeste. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026 (https://www.instagram.com/piedadelondrina/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -1496,12 +1849,118 @@
       "geoNote": null,
       "phone": "(43) 3325-1842",
       "website": null,
-      "instagram": "https://www.instagram.com/pns.fatima",
+      "instagram": "https://www.instagram.com/nsfatimalondrina/",
       "tags": [
-        "Missa"
+        "Missa",
+        "Confissão"
       ],
-      "notes": "Endereço e telefone conferidos no cadastro da circunscrição. Horários que aparecem só em diretórios de terceiros não foram copiados. A grade está a confirmar com a secretaria. Redes conferidas em 16/12/2026. A grade semanal continua a confirmar.",
-      "schedules": [],
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/nsfatimalondrina/p/DgYtzfshQ0n/. Given ig pns.fatima was WRONG (Comunidade NS Fátima, Jd. Sabará) — replaced. Bio shows older Sat 19h30; post supersedes. Confession highlight 'Confissões' (35w ≈ Apr 2026): SEG 08-11; QUA 14-17; QUI 08-10:30 e 14-15:30; SEX 14-17; SÁB 08-11 (added in schedules). ",
+      "schedules": [
+        {
+          "weekday": 3,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "16:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "07:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 1,
+          "time": "08:00",
+          "endTime": "11:00",
+          "type": "confissao",
+          "notes": "até 11h (highlight ~Apr 2026)",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "14:00",
+          "endTime": "17:00",
+          "type": "confissao",
+          "notes": "até 17h (highlight ~Apr 2026)",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "08:00",
+          "endTime": "10:30",
+          "type": "confissao",
+          "notes": "até 10h30 (highlight ~Apr 2026)",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "14:00",
+          "endTime": "15:30",
+          "type": "confissao",
+          "notes": "até 15h30 (highlight ~Apr 2026)",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "14:00",
+          "endTime": "17:00",
+          "type": "confissao",
+          "notes": "até 17h (highlight ~Apr 2026)",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "08:00",
+          "endTime": "11:00",
+          "type": "confissao",
+          "notes": "até 11h (highlight ~Apr 2026)",
+          "weekOfMonth": null
+        }
+      ],
       "slug": "nossa-senhora-de-fatima",
       "name": "Paróquia Nossa Senhora de Fátima",
       "kind": "paroquia",
@@ -1510,10 +1969,10 @@
       "lat": -23.298893,
       "lng": -51.144983,
       "geoPrecision": "edificio",
-      "sourceUrl": "https://divisaodaigreja.com/paroquia-nossa-senhora-de-fatima-vila-casoni/",
-      "sourceLabel": "Cadastro eclesiástico com o endereço da paróquia",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
+      "sourceUrl": "https://www.instagram.com/nsfatimalondrina/p/DgYtzfshQ0n/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
       "pastor": "Pe. João Bortoloci Filho, SX",
       "whatsapp": null,
       "facebook": null
@@ -1722,19 +2181,52 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3337-4077",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/amparolondrina/",
       "facebook": null,
       "whatsapp": null,
       "pastor": null,
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/8119b378-7133-416c-9df4-cbc98bfa7aab",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Leste. Capelas públicas no cadastro, sem horário publicado nesta ficha: Santa Ana. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/stories/highlights/17859984669545978/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/stories/highlights/17859984669545978/. Rua Guimarães Rosa, 140 - Interlagos. Same priest (Pe. Renato Pelisson) as Perpétuo Socorro.",
+      "schedules": [
+        {
+          "weekday": 3,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "nossa-senhora-do-carmo-shangri-la",
@@ -1751,19 +2243,76 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3327-7575",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/nscarmoshangrila/",
       "facebook": null,
-      "whatsapp": null,
+      "whatsapp": "(43) 98858-8785",
       "pastor": null,
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/d74b39f0-7cff-4875-b8f1-d8e43f691855",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Oeste. Capelas públicas no cadastro, sem horário publicado nesta ficha: São José Marello. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/stories/highlights/18412866859145598/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/stories/highlights/18412866859145598/. Bio address Darcírio Egger, 568; phone in bio (43) 3327-7577 differs from image. FB facebook.com/nscarmoshangrilab/",
+      "schedules": [
+        {
+          "weekday": 1,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 2,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "nossa-senhora-do-carmo-ouro-branco",
@@ -1780,19 +2329,68 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3341-2616",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/paroquiansdocarmolondrina/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Frei Silvio César Ferreira, OFMCap",
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/30390093-99f1-410b-9013-d626c1dbb5f0",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Sul. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/stories/highlights/18217120375361409/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/stories/highlights/18217120375361409/. Rua Verônica, 100 - Ouro Branco. 'Confissões' highlight is 148w old (Qua/Qui/Sex 14-17, Sáb 9-11) — too old, not used.",
+      "schedules": [
+        {
+          "weekday": 3,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "08:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela N.S. Aparecida",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz",
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "nossa-senhora-do-perpetuo-socorro-londrina",
@@ -1809,19 +2407,60 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3337-1285",
       "website": null,
-      "instagram": "https://www.instagram.com/perpetuosocorrolondrina",
+      "instagram": "https://www.instagram.com/perpetuosocorrolondrina/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. Renato Aparecido Ferraz Pelisson",
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/dc500cf2-4841-46dc-88a2-277753950550",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Leste. Horários de missa, confissão e adoração a confirmar. Redes conferidas em 16/12/2026. A grade semanal continua a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/stories/highlights/18024679601400885/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/stories/highlights/18024679601400885/. R. Santa Cecília, 297 - Fraternidade.",
+      "schedules": [
+        {
+          "weekday": 3,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "com novena",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "18:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "08:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "20:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "4ª sexta do mês — cura e libertação",
+          "weekOfMonth": 4
+        }
+      ]
     },
     {
       "slug": "nossa-senhora-do-rocio-londrina",
@@ -1838,19 +2477,117 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3337-5782",
       "website": null,
-      "instagram": "https://www.instagram.com/senhoradorocio",
+      "instagram": "https://www.instagram.com/senhoradorocio/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. Alessandro Bobinton Pereira da Silva",
       "tags": [
-        "Missa"
+        "Missa",
+        "Confissão"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/45f91a74-f2be-4f53-8beb-7d378de6a802",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Leste. Horários de missa, confissão e adoração a confirmar. Redes conferidas em 16/12/2026. A grade semanal continua a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/senhoradorocio/p/DYgF_QIxEqN/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/senhoradorocio/p/DYgF_QIxEqN/. Pinned post. Av. São João, 1782.",
+      "schedules": [
+        {
+          "weekday": 1,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 2,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "11:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 2,
+          "time": "15:00",
+          "endTime": "17:00",
+          "type": "confissao",
+          "notes": "15h-17h, por agendamento",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "15:00",
+          "endTime": "17:00",
+          "type": "confissao",
+          "notes": "15h-17h, por agendamento",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "14:00",
+          "endTime": "17:00",
+          "type": "confissao",
+          "notes": "14h-17h, por agendamento",
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "nossa-senhora-do-rosario-londrina",
@@ -1878,7 +2615,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Leste. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora do Paraíso, Santa Rosa de Lima. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Leste. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora do Paraíso, Santa Rosa de Lima. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -2138,7 +2875,7 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3398-2181",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/santaisabeldahungrialerroville/",
       "facebook": null,
       "whatsapp": null,
       "pastor": null,
@@ -2149,7 +2886,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Tamarana. Capelas públicas no cadastro, sem horário publicado nesta ficha: Imacula Conceição, Nossa Senhora Aparecida (Água da Laranja Azeda), Nossa Senhora Aparecida (Água da Limeira), Nossa Senhora Aparecida (Km 03), Nossa Senhora Aparecida (Leninha), Nossa Senhora da Paz (Fazenda Escócia), Nossa Senhora da Paz (Fazenda Nogueira), Santa Fé, Santa Luzia, Santo Antônio, São Francisco de Assis, São João de Maria, São Paulo, São Pedro, São Sebastião, São Vicente de Paulo. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Tamarana. Capelas públicas no cadastro, sem horário publicado nesta ficha: Imacula Conceição, Nossa Senhora Aparecida (Água da Laranja Azeda), Nossa Senhora Aparecida (Água da Limeira), Nossa Senhora Aparecida (Km 03), Nossa Senhora Aparecida (Leninha), Nossa Senhora da Paz (Fazenda Escócia), Nossa Senhora da Paz (Fazenda Nogueira), Santa Fé, Santa Luzia, Santo Antônio, São Francisco de Assis, São João de Maria, São Paulo, São Pedro, São Sebastião, São Vicente de Paulo. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026 (https://www.instagram.com/santaisabeldahungrialerroville/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -2167,7 +2904,7 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 99945-5409",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/paroq.santamonica/",
       "facebook": "https://www.facebook.com/santamonicalondrina/",
       "whatsapp": null,
       "pastor": "Pe. Carlos Escobar Gomez",
@@ -2221,12 +2958,61 @@
       "geoNote": null,
       "phone": "(43) 3338-6585",
       "website": null,
-      "instagram": "https://www.instagram.com/paroquiasantaterezinhalondrina",
+      "instagram": "https://www.instagram.com/paroquiasantaterezinhalondrina/",
       "tags": [
         "Missa"
       ],
-      "notes": "Endereço e telefone vêm do cadastro da CNBB. Uma compilação de 2023 e um diretório de terceiros não coincidem na grade semanal. Os horários ficam a confirmar com a secretaria. A CNBB vincula a Capela Nossa Senhora de Guadalupe a esta paróquia, sem endereço publicado nessa ficha. Redes conferidas em 16/12/2026. A grade semanal continua a confirmar.",
-      "schedules": [],
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/paroquiasantaterezinhalondrina/p/DYIYxK6FmUy/ (pinned); novena: /p/DYaccA9lg34/ (pinned). Given ig= verified correct. Bio says confession times are in the 'Horários' highlight - not opened (viewing notifies the account; not done).",
+      "schedules": [
+        {
+          "weekday": 6,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "08:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "10:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela N. Sra. de Guadalupe, R. Manoel Cardoso 246",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 2,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Novena Perpétua de Santa Terezinha (com missa), Matriz, semanal",
+          "weekOfMonth": null
+        }
+      ],
       "slug": "santa-terezinha",
       "name": "Paróquia Santa Terezinha do Menino Jesus",
       "kind": "paroquia",
@@ -2235,12 +3021,12 @@
       "lat": -23.261161,
       "lng": -51.188609,
       "geoPrecision": "edificio",
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/d2188ffe-5fe4-4896-8153-1476e194a9c8",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
+      "sourceUrl": "https://www.instagram.com/paroquiasantaterezinhalondrina/p/DYIYxK6FmUy/ (pinned)",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "parcial",
+      "lastConfirmedAt": "2026-12-16",
       "pastor": null,
-      "whatsapp": null,
+      "whatsapp": "(43) 3338-6585",
       "facebook": null
     },
     {
@@ -2258,7 +3044,7 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3342-6664",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/santoantoniocafezal/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. Daniel Alves Castro",
@@ -2269,7 +3055,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Sul. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora da Esperança, Santa Luzia, São Bonifácio, São Judas Tadeu. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Sul. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora da Esperança, Santa Luzia, São Bonifácio, São Judas Tadeu. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026 (https://www.instagram.com/santoantoniocafezal/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -2287,19 +3073,44 @@
       "geoNote": "Ponto do distrito de Warta no OpenStreetMap. A praça do número 76 não está interpolada.",
       "phone": "(43) 3398-4230",
       "website": null,
-      "instagram": "https://www.instagram.com/paroquiasantoantoniowarta",
+      "instagram": "https://www.instagram.com/paroquiasantoantoniowarta/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. João de Almeida Verlingue",
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/438c19ab-64d5-48bc-b77c-16362df8a12a",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Ibiporã. Capelas públicas no cadastro, sem horário publicado nesta ficha: Santo Antônio, São Miguel Arcanjo. Horários de missa, confissão e adoração a confirmar. Redes conferidas em 16/12/2026. A grade semanal continua a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/paroquiasantoantoniowarta/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/paroquiasantoantoniowarta/. Given ig= verified (bio + tagged in Arquidiocese de Londrina post). No confession/adoration found. Google also showed a near-duplicate 'Paróquia Santo Antônio da Warta' profile listing address in Cambé - likely old/secondary, not used.",
+      "schedules": [
+        {
+          "weekday": 6,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "08:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "santo-antonio-de-padua-londrina",
@@ -2316,19 +3127,76 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3327-4506",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/paroqsantoantoniooficial/",
       "facebook": null,
       "whatsapp": null,
       "pastor": null,
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/27afd7d5-b874-4470-a93b-007bf78960ff",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Oeste. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/paroqsantoantoniooficial/p/DfCWqwuycVR/ (pinned)",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/paroqsantoantoniooficial/p/DfCWqwuycVR/ (pinned). Found via Google. Wed 15h is Novena Perpétua (not listed as missa).",
+      "schedules": [
+        {
+          "weekday": 2,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Missa/Celebração da Palavra",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "18:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Missa/Celebração da Palavra",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Missa/Celebração da Palavra",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "18:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Missa/Celebração da Palavra",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "15:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "1ª sexta - Sagrado Coração de Jesus",
+          "weekOfMonth": 1
+        },
+        {
+          "weekday": 4,
+          "time": "15:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "3ª quinta - Mãe Peregrina",
+          "weekOfMonth": 3
+        }
+      ]
     },
     {
       "slug": "sao-jose-irere",
@@ -2356,7 +3224,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Tamarana. Capelas públicas no cadastro, sem horário publicado nesta ficha: Imaculada Conceição, Nossa Senhora de Fátima (Coroados), Nossa Senhora de Fátima (Taquaruna), São Paulo Apóstolo. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Tamarana. Capelas públicas no cadastro, sem horário publicado nesta ficha: Imaculada Conceição, Nossa Senhora de Fátima (Coroados), Nossa Senhora de Fátima (Taquaruna), São Paulo Apóstolo. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -2385,7 +3253,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Tamarana. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida, Nossa Senhora das Graças, Santa Luzia, Santa Terezinha. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Tamarana. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida, Nossa Senhora das Graças, Santa Luzia, Santa Terezinha. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -2500,7 +3368,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Tamarana. Capelas públicas no cadastro, sem horário publicado nesta ficha: Espírito Santo, São Judas Tadeu. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Tamarana. Capelas públicas no cadastro, sem horário publicado nesta ficha: Espírito Santo, São Judas Tadeu. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -2518,9 +3386,9 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3357-9605",
       "website": null,
-      "instagram": "https://www.instagram.com/paroquia.sao.joao.paulo.ii",
+      "instagram": "https://www.instagram.com/paroquia.sao.joao.paulo.ii/",
       "facebook": null,
-      "whatsapp": null,
+      "whatsapp": "(43) 3357-9605",
       "pastor": null,
       "tags": [
         "Missa"
@@ -2529,7 +3397,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Norte. Horários de missa, confissão e adoração a confirmar. Redes conferidas em 16/12/2026. A grade semanal continua a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Norte. Horários de missa, confissão e adoração a confirmar. Redes conferidas em 16/12/2026. A grade semanal continua a confirmar. Instagram conferido em 16/12/2026 (https://www.instagram.com/paroquia.sao.joao.paulo.ii/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -2547,7 +3415,7 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 99995-4881",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/santuario.sjt/",
       "facebook": "https://www.facebook.com/santuarioapostolicosaojudastadeu/",
       "whatsapp": null,
       "pastor": null,
@@ -2558,7 +3426,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Oeste. Capelas públicas no cadastro, sem horário publicado nesta ficha: São Paulo Apóstolo. Horários de missa, confissão e adoração a confirmar. O cadastro da paróquia indica a página https://www.facebook.com/santuarioapostolicosaojudastadeu/. A grade semanal de 2023 desse cadastro não foi copiada.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Oeste. Capelas públicas no cadastro, sem horário publicado nesta ficha: São Paulo Apóstolo. Horários de missa, confissão e adoração a confirmar. O cadastro da paróquia indica a página https://www.facebook.com/santuarioapostolicosaojudastadeu/. A grade semanal de 2023 desse cadastro não foi copiada. Instagram conferido em 16/12/2026 (https://www.instagram.com/santuario.sjt/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -2576,19 +3444,44 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3341-4525",
       "website": null,
-      "instagram": null,
-      "facebook": null,
+      "instagram": "https://www.instagram.com/saolourencolondrina/",
+      "facebook": "https://www.facebook.com/saolourencolondrina",
       "whatsapp": null,
       "pastor": null,
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/cace4964-b0b8-43c9-8516-b47c348b90a5",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Sul. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida, São Francisco de Assis, São José. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/saolourencolondrina/p/DcRpNiwz6V_/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "parcial",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/saolourencolondrina/p/DcRpNiwz6V_/. Bio: Arquidiocese de Londrina, Decanato Sul. Has 'missas' and 'confissões' highlights (not opened). Weekday times not found on posts. Old horariodemissa (2015) confessions not used.",
+      "schedules": [
+        {
+          "weekday": 0,
+          "time": "07:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz, a partir de 06/09/2026",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "10:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "18:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz",
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "sao-luiz-gonzaga-lunardelli",
@@ -2605,7 +3498,7 @@
       "geoNote": "O Nominatim não interpola o número 4213. O ponto é o edifício público associado a esse endereço.",
       "phone": "(43) 3337-0664",
       "website": "https://paroquiasaoluizgonzaga.app.ofertorio.com/",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/saoluizgonzagalondrina/",
       "facebook": null,
       "whatsapp": "(43) 99919-0923",
       "pastor": "Pe. Jefferson Bassetto",
@@ -2614,18 +3507,18 @@
         "Confissão",
         "Adoração"
       ],
-      "sourceUrl": "https://paroquiasaoluizgonzaga.app.ofertorio.com/contato/",
-      "sourceLabel": "Página de contato da Paróquia São Luiz Gonzaga",
+      "sourceUrl": "https://www.instagram.com/p/DbfsDX1C8kb/",
+      "sourceLabel": "Instagram da paróquia",
       "scheduleStatus": "parcial",
       "lastConfirmedAt": "2026-12-16",
-      "notes": "Missas publicadas no site da paróquia em 16/12/2026. A mesma página cita adoração e confissões na matriz, sem grade de horários. Pároco: Pe. Jefferson Bassetto. WhatsApp publicado: (43) 99919-0923. Decanato Leste. Capelas públicas no cadastro, sem horário próprio nesta ficha: Nossa Senhora Assunta ao Céu, Santa Edwiges, Santa Isabel, São Clemente.",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/p/DbfsDX1C8kb/. Assumed this is the Av. São João 4213 parish (Cj. Giovani Lunardelli) - confirm vs the district one. Bio has 'HORÁRIOS' highlight (not opened). Google shows an Aug 2026 reel/FB video 'Confira os horários das Santas Missas e Confissões' - post URL not located. | UPDATE: Aug-2026 reel found (image partly small; community times read from image). 'HORÁRIOS' highlight is 281w/131w (2021/2024) — too old.",
       "schedules": [
         {
           "weekday": 1,
           "time": "19:30",
           "endTime": null,
           "type": "missa",
-          "notes": null,
+          "notes": "matriz",
           "weekOfMonth": null
         },
         {
@@ -2633,7 +3526,7 @@
           "time": "19:30",
           "endTime": null,
           "type": "missa",
-          "notes": null,
+          "notes": "matriz",
           "weekOfMonth": null
         },
         {
@@ -2641,15 +3534,39 @@
           "time": "19:30",
           "endTime": null,
           "type": "missa",
-          "notes": null,
+          "notes": "matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "16:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "14:30",
+          "endTime": "16:00",
+          "type": "adoracao",
+          "notes": "matriz, ~14h30-16h",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "14:30",
+          "endTime": "16:00",
+          "type": "confissao",
+          "notes": "matriz, ~14h30-16h",
           "weekOfMonth": null
         },
         {
           "weekday": 5,
-          "time": "19:30",
+          "time": "05:30",
           "endTime": null,
           "type": "missa",
-          "notes": null,
+          "notes": "matriz",
           "weekOfMonth": null
         },
         {
@@ -2657,7 +3574,15 @@
           "time": "08:00",
           "endTime": null,
           "type": "missa",
-          "notes": null,
+          "notes": "matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "08:00",
+          "endTime": null,
+          "type": "confissao",
+          "notes": "matriz, após a missa (até ~9h30/10h30, parcialmente legível)",
           "weekOfMonth": null
         },
         {
@@ -2665,7 +3590,7 @@
           "time": "07:30",
           "endTime": null,
           "type": "missa",
-          "notes": null,
+          "notes": "matriz",
           "weekOfMonth": null
         },
         {
@@ -2673,7 +3598,7 @@
           "time": "09:30",
           "endTime": null,
           "type": "missa",
-          "notes": null,
+          "notes": "matriz",
           "weekOfMonth": null
         },
         {
@@ -2681,7 +3606,7 @@
           "time": "19:00",
           "endTime": null,
           "type": "missa",
-          "notes": null,
+          "notes": "matriz",
           "weekOfMonth": null
         }
       ]
@@ -2712,7 +3637,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Tamarana. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida, São José. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Tamarana. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida, São José. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -2803,7 +3728,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Oeste. Capelas públicas no cadastro, sem horário publicado nesta ficha: Santo André. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Oeste. Capelas públicas no cadastro, sem horário publicado nesta ficha: Santo André. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -2832,7 +3757,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Norte. Capelas públicas no cadastro, sem horário publicado nesta ficha: Santos Reis, São Pio de Pietrelcina. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Norte. Capelas públicas no cadastro, sem horário publicado nesta ficha: Santos Reis, São Pio de Pietrelcina. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -2954,62 +3879,13 @@
       "geoNote": null,
       "phone": "(43) 3329-7064",
       "website": "https://www.paroquiasagradoscoracoes.com.br/",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/paroquiasagrados/",
       "tags": [
         "Missa",
-        "Confissão",
-        "Adoração"
+        "Confissão"
       ],
-      "notes": "Estes horários estavam publicados na página de horários da paróquia. Em 25/11/2026 o domínio não respondeu a uma nova consulta, então a grade fica como parcial. Telefone da Arquidiocese: (43) 3329-7064. A página de horários também cita o WhatsApp (43) 99928-5247. Confirme antes de ir.",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/stories/highlights/17982328890130722/. Bio confirms Londrina, Centro. 1st Friday: Mass in honor of the Sacred Heart 18:30, confessions 15:30-18:30 (post ~Nov 2026). Site paroquiasagradoscoracoes.com.br.",
       "schedules": [
-        {
-          "weekday": 1,
-          "time": "18:30",
-          "endTime": null,
-          "type": "missa",
-          "notes": null,
-          "weekOfMonth": null
-        },
-        {
-          "weekday": 2,
-          "time": "18:30",
-          "endTime": null,
-          "type": "missa",
-          "notes": null,
-          "weekOfMonth": null
-        },
-        {
-          "weekday": 4,
-          "time": "18:30",
-          "endTime": null,
-          "type": "missa",
-          "notes": null,
-          "weekOfMonth": null
-        },
-        {
-          "weekday": 5,
-          "time": "18:30",
-          "endTime": null,
-          "type": "missa",
-          "notes": null,
-          "weekOfMonth": null
-        },
-        {
-          "weekday": 3,
-          "time": "15:30",
-          "endTime": null,
-          "type": "missa",
-          "notes": null,
-          "weekOfMonth": null
-        },
-        {
-          "weekday": 6,
-          "time": "19:00",
-          "endTime": null,
-          "type": "missa",
-          "notes": null,
-          "weekOfMonth": null
-        },
         {
           "weekday": 0,
           "time": "08:00",
@@ -3035,27 +3911,67 @@
           "weekOfMonth": null
         },
         {
+          "weekday": 1,
+          "time": "18:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
           "weekday": 2,
-          "time": "16:00",
-          "endTime": "18:30",
-          "type": "confissao",
-          "notes": "Até 18h30",
+          "time": "18:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
           "weekOfMonth": null
         },
         {
           "weekday": 3,
-          "time": "16:00",
-          "endTime": "18:30",
-          "type": "confissao",
-          "notes": "Até 18h30",
+          "time": "18:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
           "weekOfMonth": null
         },
         {
           "weekday": 4,
-          "time": "14:30",
-          "endTime": "18:00",
-          "type": "adoracao",
-          "notes": "Até 18h",
+          "time": "18:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "15:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 2,
+          "time": "16:00",
+          "endTime": "18:30",
+          "type": "confissao",
+          "notes": "16:00-18:30",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "16:00",
+          "endTime": "18:30",
+          "type": "confissao",
+          "notes": "16:00-18:30",
           "weekOfMonth": null
         }
       ],
@@ -3067,10 +3983,10 @@
       "lat": -23.319444,
       "lng": -51.156167,
       "geoPrecision": "edificio",
-      "sourceUrl": "https://www.paroquiasagradoscoracoes.com.br/horarios-de-missas/",
-      "sourceLabel": "Página de horários da Paróquia dos Sagrados Corações",
-      "scheduleStatus": "parcial",
-      "lastConfirmedAt": null,
+      "sourceUrl": "https://www.instagram.com/stories/highlights/17982328890130722/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
       "pastor": "Pe. José Onero dos Santos",
       "whatsapp": null,
       "facebook": null
@@ -3101,14 +4017,14 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Oeste. A CNBB registra esta comunidade como quase paróquia. Ela entra na conta de 84 da Arquidiocese. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Oeste. A CNBB registra esta comunidade como quase paróquia. Ela entra na conta de 84 da Arquidiocese. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
       "slug": "santuario-nossa-senhora-aparecida",
       "name": "Santuário Nossa Senhora Aparecida",
       "kind": "santuario",
-      "address": "Rua Grajaú, 245",
+      "address": "Rua Grajaú, 257",
       "neighborhood": "Vila Nova",
       "city": "Londrina",
       "state": "PR",
@@ -3119,19 +4035,172 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3329-1039",
       "website": "https://www.santuariolondrina.com.br/",
-      "instagram": "https://www.instagram.com/santuariolondrina",
+      "instagram": "https://www.instagram.com/santuariolondrina/",
       "facebook": "https://www.facebook.com/SantuarioLondrina",
-      "whatsapp": null,
+      "whatsapp": "(43) 99992-3050",
       "pastor": null,
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/b9f56ca1-271c-4b56-abe6-af42c474fc8a",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Leste. Horários de missa, confissão e adoração a confirmar. Redes conferidas em 16/12/2026. A grade semanal continua a confirmar. O site do santuário, em 2026, escreve Rua Grajaú, 257. O cadastro da CNBB traz o número 245. A página não publica a grade numérica.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/stories/highlights/17908578304808597/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/stories/highlights/17908578304808597/. ig= verified. Confissões highlight is 127w (Jul 2024) and Hora Santa 277w (2021): too old, not used. Unverified old confession times (Jul 2024): Dom 15-17h, Sáb 9-11h, Qua/Qui/Sex 9-11h e 14-17h, confirm priest via WhatsApp.",
+      "schedules": [
+        {
+          "weekday": 0,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "11:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "transmitida",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "16:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "transmitida",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "18:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "18:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 1,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 2,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 2,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "10:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "15:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "transmitida",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "12:10",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "18:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "city": "Londrina",
@@ -3266,19 +4335,110 @@
       "geoNote": "O número não foi encontrado no OpenStreetMap. O ponto é a localidade ou o CEP mais próximo.",
       "phone": "(43) 3661-1276",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/pnsps_alvorada/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. Alan Carlos Araujo de Oliveira",
       "tags": [
-        "Missa"
+        "Missa",
+        "Confissão",
+        "Adoração"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/4cd7cfd1-6663-43e0-a0bf-a46b7c4f1782",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Sertanópolis. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida, Nossa Senhora da Esperança, Santa Rosa, Santo Antônio, São João Batista. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/pnsps_alvorada/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/pnsps_alvorada/ ; https://www.instagram.com/stories/highlights/18125794534818009/. Bio confirms Alvorada do Sul. Weekly 'Prog. Semanal' story 2026-12-15 shows Wed 19:30 as Celebração da Palavra that week.",
+      "schedules": [
+        {
+          "weekday": 3,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "novena do padroeiro",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "18:00",
+          "endTime": "19:00",
+          "type": "adoracao",
+          "notes": "18h-19h",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "18:00",
+          "endTime": "19:00",
+          "type": "confissao",
+          "notes": "18h-19h",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "08:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "10:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 1,
+          "time": "20:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "última segunda do mês",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "15:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "1ª sexta do mês",
+          "weekOfMonth": 1
+        },
+        {
+          "weekday": 5,
+          "time": "12:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "demais sextas",
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "santa-margarida-de-cortona-bela-vista-do-paraiso",
@@ -3306,7 +4466,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Sertanópolis. Capelas públicas no cadastro, sem horário publicado nesta ficha: Cristo Rei, Nossa Senhora Aparecida, Santa Terezinha. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Sertanópolis. Capelas públicas no cadastro, sem horário publicado nesta ficha: Cristo Rei, Nossa Senhora Aparecida, Santa Terezinha. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -3335,7 +4495,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Sertanópolis. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida, Nossa Senhora de Fátima, Sagrada Família, Santo Antônio de Pádua, São Francisco de Assis, São Sebastião. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Sertanópolis. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida, Nossa Senhora de Fátima, Sagrada Família, Santo Antônio de Pádua, São Francisco de Assis, São Sebastião. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -3353,7 +4513,7 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3254-8448",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/paroquiacristorei.cambe2/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. Lucimar de Assis Mendes, SF",
@@ -3364,7 +4524,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Cambé. Capelas públicas no cadastro, sem horário publicado nesta ficha: Santo Antônio, São João Batista. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Cambé. Capelas públicas no cadastro, sem horário publicado nesta ficha: Santo Antônio, São João Batista. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026 (https://www.instagram.com/paroquiacristorei.cambe2/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -3382,19 +4542,52 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3154-1764",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/paroquiansaparecidasilvino/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. Luis Carlos Greco da Silva",
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/1da59b16-6f24-4943-aa38-cc65cdc065bf",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Cambé. Capelas públicas no cadastro, sem horário publicado nesta ficha: São Caetano de Thiene, São Francisco de Assis. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/stories/highlights/18102219793938244/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/stories/highlights/18102219793938244/. Bio confirms Jd. Silvino, Cambé.",
+      "schedules": [
+        {
+          "weekday": 3,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "15:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "nossa-senhora-de-fatima-cambe",
@@ -3411,8 +4604,8 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3154-6093",
       "website": null,
-      "instagram": null,
-      "facebook": null,
+      "instagram": "https://www.instagram.com/pnsfatimacambe/",
+      "facebook": "https://www.facebook.com/PNSFCAMBE",
       "whatsapp": null,
       "pastor": "Pe. José Moreira Ribeiro, CM",
       "tags": [
@@ -3422,7 +4615,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Cambé. Capelas públicas no cadastro, sem horário publicado nesta ficha: Santa Tereza D’Ávila, São Camilo de Lellis, São Francisco de Assis. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Cambé. Capelas públicas no cadastro, sem horário publicado nesta ficha: Santa Tereza D’Ávila, São Camilo de Lellis, São Francisco de Assis. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026 (https://www.instagram.com/pnsfatimacambe/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -3517,11 +4710,11 @@
       "lng": -51.2801609,
       "geoPrecision": "via",
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
-      "phone": "(43) 3254-3342",
+      "phone": "(43) 3251-7735",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/paroquiasantoantoniocambe/",
       "facebook": "https://www.facebook.com/santoantoniocambe/",
-      "whatsapp": null,
+      "whatsapp": "(43) 99930-0222",
       "pastor": "Pe. Luciano Macedo, SAC",
       "tags": [
         "Missa"
@@ -3530,7 +4723,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Cambé. Capelas públicas no cadastro, sem horário publicado nesta ficha: Mãe do Divino Amor, Rainha dos Apóstolos, Santa Helena, Santa Terezinha. Horários de missa, confissão e adoração a confirmar. Redes conferidas em 16/12/2026. A grade semanal continua a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Cambé. Capelas públicas no cadastro, sem horário publicado nesta ficha: Mãe do Divino Amor, Rainha dos Apóstolos, Santa Helena, Santa Terezinha. Horários de missa, confissão e adoração a confirmar. Redes conferidas em 16/12/2026. A grade semanal continua a confirmar. Instagram conferido em 16/12/2026 (https://www.instagram.com/paroquiasantoantoniocambe/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -3548,19 +4741,92 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3253-1216",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/psfxcambe/",
       "facebook": null,
       "whatsapp": null,
       "pastor": null,
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/0df8650e-4f24-4fdb-be31-1fb93b9069dc",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Cambé. Capelas públicas no cadastro, sem horário publicado nesta ficha: Divino Espírito Santo, Sagrada Família. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/psfxcambe/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/psfxcambe/. Found via IG search (Google didn't name it). Decanato confession calendar: confessions 17/12 19h (one-off).",
+      "schedules": [
+        {
+          "weekday": 0,
+          "time": "08:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "18:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 1,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 2,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "18:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "1º sábado do mês",
+          "weekOfMonth": 1
+        }
+      ]
     },
     {
       "slug": "sao-pedro-e-sao-paulo-cambe",
@@ -3577,19 +4843,60 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3154-6132",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/saopedroesaopaulocambe/",
       "facebook": null,
-      "whatsapp": null,
+      "whatsapp": "(43) 97400-8594",
       "pastor": null,
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/f66d56be-217b-451d-995a-3a7e358741ec",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Cambé. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora da Rosa Mística, Nossa Senhora das Graças. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/stories/highlights/18085259614880120/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/stories/highlights/18085259614880120/. Rejected @saopedroepaulo (Diocese de Santo André, SP).",
+      "schedules": [
+        {
+          "weekday": 0,
+          "time": "08:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "1ª sexta do mês",
+          "weekOfMonth": 1
+        }
+      ]
     },
     {
       "slug": "sao-vicente-pallotti-cambe",
@@ -3606,19 +4913,52 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 99993-9065",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/p.s.v.p_pallotti/",
       "facebook": null,
-      "whatsapp": null,
+      "whatsapp": "(43) 99993-9065",
       "pastor": "Pe. Augustin Mukamba Basubi",
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/7ef6b55d-204e-4028-b540-96b5d1ea4239",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Cambé. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida, Santa Luzia, São Sebastião. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/p.s.v.p_pallotti/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/p.s.v.p_pallotti/. Bio: 'Matriz da Paróquia São Vicente Pallotti de Cambé'.",
+      "schedules": [
+        {
+          "weekday": 0,
+          "time": "08:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 1,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "06:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "nossa-senhora-das-gracas-centenario-do-sul",
@@ -3646,7 +4986,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Porecatu. Capelas públicas no cadastro, sem horário publicado nesta ficha: Cristo Redentor, Jesus Misericordioso, Mãe Rainha, Nossa Senhora Aparecida, Sagrada Família, Sagrado Coração de Jesus, Santo Antônio, Santo Expedito. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Porecatu. Capelas públicas no cadastro, sem horário publicado nesta ficha: Cristo Redentor, Jesus Misericordioso, Mãe Rainha, Nossa Senhora Aparecida, Sagrada Família, Sagrado Coração de Jesus, Santo Antônio, Santo Expedito. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -3664,19 +5004,68 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3662-1395",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/paroquiasaojoaobastista/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. Jaime Alonso Botero Gallo",
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/1efed4ef-e719-4b82-8b15-e38f103dd39a",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Porecatu. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida, Nossa Senhora das Graças (Florestan Fernandes), Nossa Senhora das Graças (Manuel Tudela), Nossa Senhora do Perpétuo Socorro. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/paroquiasaojoaobastista/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/paroquiasaojoaobastista/. Found via Google AI overview; handle is spelled 'bastista'. Bio confirms Florestópolis/PR.",
+      "schedules": [
+        {
+          "weekday": 3,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "nas capelas",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "07:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "nossa-senhora-da-paz-ibipora",
@@ -3693,19 +5082,140 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3158-3003",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/nspazibipora/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. Paulo Henrique Rorato",
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/8e938d2a-e9e5-4126-bd9a-459468cc419b",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Ibiporã. Capelas públicas no cadastro, sem horário publicado nesta ficha: Coração Imaculado de Maria, Nossa Senhora da Consolação, Nossa Senhora da Esperança, Nossa Senhora de Fátima, Nossa Senhora de Guadalupe, Santa Cruz, Santo Alberico Cresciteli, São João Batista, São José. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/nspazibipora",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/nspazibipora. Bio: Paróquia Nossa Senhora da Paz - Ibiporã, Centro. Schedule from bio. Note: bio text reads 'MISSAS' (typo reproduced). Only highlight 'Escritório' (office hours), not opened.",
+      "schedules": [
+        {
+          "weekday": 0,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 1,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 1,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 2,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 2,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "12:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "nossa-senhora-das-gracas-ibipora",
@@ -3720,11 +5230,11 @@
       "lng": -51.0219001,
       "geoPrecision": "via",
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
-      "phone": "(43) 3258-7680",
+      "phone": "(43) 3158-7680",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/paroquiansdasgracas.ibipora/",
       "facebook": null,
-      "whatsapp": null,
+      "whatsapp": "(43) 3158-7680",
       "pastor": "Pe. Paulo Ricardo Batista",
       "tags": [
         "Missa"
@@ -3733,7 +5243,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Ibiporã. Capelas públicas no cadastro, sem horário publicado nesta ficha: Jesus Bom Pastor, Nossa Senhora Aparecida, Nossa Senhora do Perpétuo Socorro, Santa Maria Crucifixa de Rosa, São Geraldo, São Miguel Arcanjo. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Ibiporã. Capelas públicas no cadastro, sem horário publicado nesta ficha: Jesus Bom Pastor, Nossa Senhora Aparecida, Nossa Senhora do Perpétuo Socorro, Santa Maria Crucifixa de Rosa, São Geraldo, São Miguel Arcanjo. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026 (https://www.instagram.com/paroquiansdasgracas.ibipora/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -3751,19 +5261,124 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3158-1444",
       "website": null,
-      "instagram": null,
-      "facebook": null,
-      "whatsapp": null,
+      "instagram": "https://www.instagram.com/paroquiasaorafaelibipora/",
+      "facebook": "https://www.facebook.com/paroquiasaorafaelibipora",
+      "whatsapp": "(43) 3158-1444",
       "pastor": null,
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/d8e56db3-4e87-47c4-9118-e39b06693a69",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Ibiporã. Capelas públicas no cadastro, sem horário publicado nesta ficha: Jesus Misericordioso, Nossa Senhora Aparecida, Santa Paula, São Bento, São Pedro, São Sebastião. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/p/DYBTN_3kZGJ/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/p/DYBTN_3kZGJ/. Fora da grade semanal: Comunidade N. Sra. de Lourdes - 2º sábado do mês, time not stated. Bio: Arquidiocese de Londrina, pároco Pe. Pedro. Pinned schedule post May 2026. Other pinned post (2026-05-08) is just an LGPD/photo notice. No highlights. Facebook URL inferred from same handle seen in Google (fb.com/paroquiasaorafaelibipora) - unverified.",
+      "schedules": [
+        {
+          "weekday": 1,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz São Rafael",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz São Rafael",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "08:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz São Rafael",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "08:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz São Rafael",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Matriz São Rafael",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela Santa Paula Frassinetti",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela Santa Paula Frassinetti",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 2,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela Jesus Misericordioso",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela Jesus Misericordioso",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "10:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela São Sebastião - 3º domingo do mês",
+          "weekOfMonth": 3
+        },
+        {
+          "weekday": 6,
+          "time": "18:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela São Pedro Apóstolo - 3º sábado do mês",
+          "weekOfMonth": 3
+        },
+        {
+          "weekday": 6,
+          "time": "18:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela N. Sra. Aparecida - 4º sábado do mês",
+          "weekOfMonth": 4
+        },
+        {
+          "weekday": 0,
+          "time": "10:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela São Bento - 4º domingo do mês",
+          "weekOfMonth": 4
+        }
+      ]
     },
     {
       "slug": "sao-jose-jaguapita",
@@ -3780,7 +5395,7 @@
       "geoNote": "O número não foi encontrado no OpenStreetMap. O ponto é a localidade ou o CEP mais próximo.",
       "phone": "(43) 3272-1251",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/paroquiasaojosejaguapita/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. Laurindo Lopes da Silva",
@@ -3791,7 +5406,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Rolândia. Capelas públicas no cadastro, sem horário publicado nesta ficha: Bom Jesus dos Perdões, Nossa Senhora Aparecida, Nossa Senhora da Guia, Santa Luzia, Santa Mônica, Santa Rita de Cássia, Santo Agostinho, Santo Antônio (Fazenda Água das Pedras), Santo Antônio (KM 09), São Luiz Gonzaga, São Sebastião, São Vicente de Paulo. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Rolândia. Capelas públicas no cadastro, sem horário publicado nesta ficha: Bom Jesus dos Perdões, Nossa Senhora Aparecida, Nossa Senhora da Guia, Santa Luzia, Santa Mônica, Santa Rita de Cássia, Santo Agostinho, Santo Antônio (Fazenda Água das Pedras), Santo Antônio (KM 09), São Luiz Gonzaga, São Sebastião, São Vicente de Paulo. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026 (https://www.instagram.com/paroquiasaojosejaguapita/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -3820,7 +5435,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Porecatu. Capelas públicas no cadastro, sem horário publicado nesta ficha: São João Batista. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Porecatu. Capelas públicas no cadastro, sem horário publicado nesta ficha: São João Batista. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -3849,7 +5464,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Porecatu. Capelas públicas no cadastro, sem horário publicado nesta ficha: São Benedito. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Porecatu. Capelas públicas no cadastro, sem horário publicado nesta ficha: São Benedito. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -3867,19 +5482,52 @@
       "geoNote": "O número não foi encontrado no OpenStreetMap. O ponto é a localidade ou o CEP mais próximo.",
       "phone": "(43) 98427-0798",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/nossasenhoraporecatu/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. Edivan Pedro dos Santos",
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/0a0e0fe2-f076-4f54-b187-bb6bac62dbd0",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Porecatu. Capelas públicas no cadastro, sem horário publicado nesta ficha: Irmã Clorinda, Nossa Senhora Auxiliadora, Nossa Senhora de Belém, Sagrado Coração de Maria, São José Operário. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/stories/highlights/18034594337638820/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "parcial",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/stories/highlights/18034594337638820/. Fora da grade semanal: Adoração Eucarística após a missa das 06:30 (sem horário de término). Bio confirms Porecatu. Highlight 'Missas Diárias' has 4 stories (Mon–Thu) only; Fri–Sun times not found there. Highlight 'Santa missa' is 112w (too old), not used. Grid posts are mostly pároco @padreedivan content.",
+      "schedules": [
+        {
+          "weekday": 1,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela do Santíssimo - Missa pelas almas",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 2,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela do Santíssimo - Sagrada Face",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Igreja Matriz - Novena perpétua a N. Sra. Aparecida",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "seguida de Adoração Eucarística",
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "sao-joao-batista-prado-ferreira",
@@ -3896,7 +5544,7 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 92001-3777",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/psjb_paroquia/",
       "facebook": null,
       "whatsapp": null,
       "pastor": null,
@@ -3907,7 +5555,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Porecatu. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida, São Roque. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Porecatu. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida, São Roque. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026 (https://www.instagram.com/psjb_paroquia/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -3925,7 +5573,7 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3235-1215",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/paroquiaprimeirodemaio_pr/",
       "facebook": null,
       "whatsapp": null,
       "pastor": null,
@@ -3936,14 +5584,14 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Sertanópolis. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora da Salete, Nossa Senhora de Fátima, Santa Luzia (Distrito de Ibiaci), Santa Luzia (Sítio Água das Pedras), São Mateus. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Sertanópolis. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora da Salete, Nossa Senhora de Fátima, Santa Luzia (Distrito de Ibiaci), Santa Luzia (Sítio Água das Pedras), São Mateus. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026 (https://www.instagram.com/paroquiaprimeirodemaio_pr/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
       "slug": "nossa-senhora-aparecida-rolandia",
       "name": "Paróquia Nossa Senhora Aparecida (Rolândia)",
       "kind": "paroquia",
-      "address": "Rua Reinaldo Massi, 762",
+      "address": "Praça Beviláqua",
       "neighborhood": "Vila Oliveira",
       "city": "Rolândia",
       "state": "PR",
@@ -3954,19 +5602,101 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 98842-8035",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/aparecidarolandia/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. Elizeu Bonfim de Souza",
       "tags": [
-        "Missa"
+        "Missa",
+        "Adoração"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/30df96eb-09a2-4c6f-9163-e9455c62ad54",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Rolândia. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora de Guadalupe, Santa Luzia. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/p/Dg-SY2Pm1bP/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/p/Dg-SY2Pm1bP/. Bio: paróquia da @arquidiocesedelondrina, pároco @elizeubonfims12, linktr.ee/pascomaparecidarolandia. Secretaria: Qua–Sex 08–12/13–18, Sáb 08–12. Also a one-off Christmas confession drive post (Dec 2026).",
+      "schedules": [
+        {
+          "weekday": 3,
+          "time": "15:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Igreja",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Igreja",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Igreja",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "10:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Igreja",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "17:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Igreja",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "07:30",
+          "endTime": "18:00",
+          "type": "adoracao",
+          "notes": "Igreja, 07:30-18:00 após a missa",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "1ª sexta-feira do mês - Sagrado Coração de Jesus (Igreja)",
+          "weekOfMonth": 1
+        },
+        {
+          "weekday": 6,
+          "time": "07:20",
+          "endTime": null,
+          "type": "missa",
+          "notes": "1º sábado do mês - Imaculado Coração de Maria (Igreja)",
+          "weekOfMonth": 1
+        }
+      ]
     },
     {
       "slug": "sao-jose-rolandia",
@@ -3983,19 +5713,92 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3255-2293",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/saojoserolandia/",
       "facebook": null,
       "whatsapp": null,
       "pastor": "Pe. Romão Antônio Martini Martins",
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/a7de12a9-1ae4-4fda-9eeb-64244e915a73",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Rolândia. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/saojoserolandia",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/saojoserolandia. Bio: Paróquia São José (Rolândia) with Mass times. Highlights 'NatalFest 2025', 'Via Sacra' (seasonal, not opened). Recent grid mostly pároco @peromaomartins posts; only own recent post is Auto de Natal (Dec 2026).",
+      "schedules": [
+        {
+          "weekday": 1,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 2,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "07:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "18:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "07:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "09:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "18:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "sao-martinho-rolandia",
@@ -4023,7 +5826,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Rolândia. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Rolândia. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -4041,19 +5844,92 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 99801-9789",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/saopauloapostolo.oficial/",
       "facebook": null,
       "whatsapp": null,
       "pastor": null,
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/fdcfe9d3-9bcf-4d8a-a19f-932a37d2d9b3",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Rolândia. Capelas públicas no cadastro, sem horário publicado nesta ficha: São Pedro, São Rafael. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/p/DgcwyYNEa5j/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/p/DgcwyYNEa5j/. Fora da grade semanal: Quinta feira: Missa e Adoração ao Santíssimo (time not stated); Quinta feira: adoração ao Santíssimo (time not stated). Bio: pároco @izzojunior. Highlight 'Horário missa' is 133w (too old), not used. No Tuesday Mass. Recent posts: new secretaria hours from 16/12, Christmas confession days (special).",
+      "schedules": [
+        {
+          "weekday": 1,
+          "time": "07:15",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "07:15",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "19:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "07:15",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "18:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "08:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "transmissão ao vivo no Instagram",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "10:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "18:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": null,
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "20:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "1ª sexta do mês - Sagrado Coração de Jesus, Capela São Pedro (Belinho do Vermelho)",
+          "weekOfMonth": 1
+        }
+      ]
     },
     {
       "slug": "sao-pedro-apostolo-e-nossa-senhora-de-fatima-rolandia",
@@ -4070,9 +5946,9 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3255-1391",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/par.saopedrorolandia/",
       "facebook": null,
-      "whatsapp": null,
+      "whatsapp": "(43) 3255-1391",
       "pastor": "Frei Gilberto de Oliveira, OSA",
       "tags": [
         "Missa"
@@ -4081,7 +5957,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Rolândia. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora das Graças, Sagrado Coração de Jesus, Santa Rita de Cássia, Santo Agostinho. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Rolândia. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora das Graças, Sagrado Coração de Jesus, Santa Rita de Cássia, Santo Agostinho. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026 (https://www.instagram.com/par.saopedrorolandia/). A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -4110,7 +5986,7 @@
       "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
       "scheduleStatus": "a_confirmar",
       "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Rolândia. Capelas públicas no cadastro, sem horário publicado nesta ficha: Santo Antônio. Horários de missa, confissão e adoração a confirmar.",
+      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Rolândia. Capelas públicas no cadastro, sem horário publicado nesta ficha: Santo Antônio. Horários de missa, confissão e adoração a confirmar. Instagram conferido em 16/12/2026. A grade semanal continua a confirmar.",
       "schedules": []
     },
     {
@@ -4128,19 +6004,100 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 3232-1248",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/santateresinha.sertanopolis/",
       "facebook": null,
       "whatsapp": null,
       "pastor": null,
       "tags": [
         "Missa"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/ac84a9e2-b1e2-4836-8670-c07ae11bfe7e",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Sertanópolis. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida, Nossa Senhora da Glória, Nossa Senhora do Perpétuo Socorro, Nossa Senhora Rainha dos Apóstolos, Santana, Santo Antônio. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/stories/highlights/17939071419324922/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "confirmado",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/stories/highlights/17939071419324922/. Mass times only. No confession or adoration schedule found (07/12 confessions were a one-off Advent event). Bio has a YouTube link. Also tagged by @arquidiocesedelondrina.",
+      "schedules": [
+        {
+          "weekday": 2,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela N. Sra. Rainha dos Apóstolos",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "18:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela N. Sra. Rainha dos Apóstolos",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "06:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela N. Sra. Rainha dos Apóstolos",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "10:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela N. Sra. Rainha dos Apóstolos",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "18:00",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela N. Sra. Rainha dos Apóstolos",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 5,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela N. Sra. Aparecida",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 6,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela N. Sra. Aparecida",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 4,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela N. Sra. do Perpétuo Socorro",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 0,
+          "time": "07:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capela N. Sra. do Perpétuo Socorro",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "19:30",
+          "endTime": null,
+          "type": "missa",
+          "notes": "Capelas rurais (rotating, check Instagram)",
+          "weekOfMonth": null
+        }
+      ]
     },
     {
       "slug": "sao-roque-tamarana",
@@ -4157,19 +6114,37 @@
       "geoNote": "Ponto da via no OpenStreetMap. O número pode não estar interpolado.",
       "phone": "(43) 99995-5818",
       "website": null,
-      "instagram": null,
+      "instagram": "https://www.instagram.com/paroquia_saoroquetamarana/",
       "facebook": null,
       "whatsapp": null,
       "pastor": null,
       "tags": [
-        "Missa"
+        "Confissão",
+        "Adoração"
       ],
-      "sourceUrl": "https://portalcdicbr.cnbb.org.br/igreja/1f379df0-ef2e-4592-86fd-24aa9ce101f8",
-      "sourceLabel": "Portal de consultas da CNBB (CDICBR)",
-      "scheduleStatus": "a_confirmar",
-      "lastConfirmedAt": null,
-      "notes": "Endereço, telefone e pároco conferidos no cadastro da CNBB em 16/12/2026. Decanato Tamarana. Capelas públicas no cadastro, sem horário publicado nesta ficha: Nossa Senhora Aparecida (Bairo Moreiras), Nossa Senhora Aparecida (Bairro do Rio Preto), Nossa Senhora Aparecida (Bairro Mineiros), Nossa Senhora Aparecida (Vila Rural I), Santa Inês, São Benedito, São Francisco de Assis, São José (Assentamento Mandasaia), São José (Assentamento Serraria), São José (Gleba Cachoeirinha), São Judas Tadeu, São Sebastião, São Vicente de Paulo. Horários de missa, confissão e adoração a confirmar.",
-      "schedules": []
+      "sourceUrl": "https://www.instagram.com/p/DfU0b0LODZl/",
+      "sourceLabel": "Instagram da paróquia",
+      "scheduleStatus": "parcial",
+      "lastConfirmedAt": "2026-12-16",
+      "notes": "Grade conferida no Instagram da paróquia em 16/12/2026. Fonte: https://www.instagram.com/p/DfU0b0LODZl/ ; https://www.instagram.com/stories/highlights/18320191789206659/. Fora da grade semanal: afternoon, by appointment at the parish office (no exact time given); afternoon, by appointment at the parish office (no exact time given); afternoon, by appointment at the parish office (no exact time given). Bio: founded 1957, @arquidiocesedelondrina. Office hours (highlight 'Secretaria' 98w / story 2025-01-27): Seg–Sex 8–12/13–17, Sáb 8–12. An older story in the same highlight (2025-02-16) said adoration Wednesdays 18h; replaced by the Nov 2026 post (Thursdays 15h). No weekly Mass schedule found. 09/12 confessions were a one-off Advent event.",
+      "schedules": [
+        {
+          "weekday": 4,
+          "time": "15:00",
+          "endTime": null,
+          "type": "adoracao",
+          "notes": "Igreja Matriz",
+          "weekOfMonth": null
+        },
+        {
+          "weekday": 3,
+          "time": "17:00",
+          "endTime": "19:00",
+          "type": "confissao",
+          "notes": "17h–19h, walk-in (ordem de chegada)",
+          "weekOfMonth": null
+        }
+      ]
     }
   ]
 }
