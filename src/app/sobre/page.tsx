@@ -14,8 +14,9 @@ export default function AboutPage() {
       <header>
         <h1 className="font-serif text-5xl text-navy sm:text-6xl">Sobre a Bússola</h1>
         <p className="mt-4 text-xl">
-          A Bússola Católica ajuda quem está em Londrina a achar a próxima missa,
-          confissão ou adoração, com a distância a partir de onde a pessoa está.
+          A Bússola Católica ajuda a achar a próxima missa, confissão ou adoração
+          na Arquidiocese de Londrina, com a distância a partir de onde a pessoa está.
+          A lista oficial tem 84 paróquias, em Londrina e nos outros 15 municípios.
         </p>
       </header>
       <section className="grid gap-3">

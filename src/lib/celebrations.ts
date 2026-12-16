@@ -41,7 +41,7 @@ export function inTimeWindow(time: string, window: TimeWindow): boolean {
 export function matchesText(place: Place, query: string): boolean {
   const needle = query.trim().toLocaleLowerCase("pt-BR");
   if (!needle) return true;
-  const haystack = `${place.name} ${place.neighborhood} ${place.address} ${place.tags.join(" ")}`.toLocaleLowerCase(
+  const haystack = `${place.name} ${place.neighborhood} ${place.city} ${place.address} ${place.tags.join(" ")}`.toLocaleLowerCase(
     "pt-BR",
   );
   return haystack.includes(needle);
@@ -49,6 +49,11 @@ export function matchesText(place: Place, query: string): boolean {
 
 export function matchesTags(place: Place, tags: string[]): boolean {
   return tags.every((tag) => place.tags.includes(tag));
+}
+
+export function matchesCity(place: Place, city: string): boolean {
+  if (!city || city === "todas") return true;
+  return place.city === city;
 }
 
 function dateForMode(mode: DayMode, now: Date, selectedDate: string) {
@@ -71,14 +76,17 @@ export function buildCelebrations(input: {
   window: TimeWindow;
   tags: string[];
   query: string;
+  city: string;
 }): { rows: CelebrationRow[]; unconfirmed: UnconfirmedPlace[] } {
   const target = dateForMode(input.mode, input.now, input.selectedDate);
+  const inScope = (place: Place) =>
+    matchesText(place, input.query) &&
+    matchesTags(place, input.tags) &&
+    matchesCity(place, input.city);
   const rows: CelebrationRow[] = [];
 
   for (const place of input.places) {
-    if (!matchesText(place, input.query) || !matchesTags(place, input.tags)) {
-      continue;
-    }
+    if (!inScope(place)) continue;
     const distanceKm = haversineKm(input.origin, place);
     for (const schedule of place.schedules) {
       if (input.type !== "todas" && schedule.type !== input.type) continue;
@@ -134,9 +142,7 @@ export function buildCelebrations(input: {
     input.window === "qualquer" && input.mode !== "data";
   if (showUnconfirmed) {
     for (const place of input.places) {
-      if (!matchesText(place, input.query) || !matchesTags(place, input.tags)) {
-        continue;
-      }
+      if (!inScope(place)) continue;
       const wantedTag = input.type === "todas" ? null : TYPE_TAG[input.type];
       const hasSchedule =
         input.type === "todas"

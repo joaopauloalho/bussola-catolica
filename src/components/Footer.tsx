@@ -7,7 +7,7 @@ export function Footer() {
         <div>
           <p className="font-serif text-3xl">Bússola Católica</p>
           <p className="mt-2 text-gold-bright">
-            Um guia gratuito para achar missa, confissão e adoração em Londrina.
+            Um guia gratuito das 84 paróquias da Arquidiocese de Londrina.
           </p>
         </div>
         <div>

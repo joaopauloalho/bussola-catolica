@@ -28,8 +28,11 @@ export type Place = {
   geoPrecision: GeoPrecision;
   geoNote: string | null;
   phone: string | null;
+  whatsapp: string | null;
   website: string | null;
   instagram: string | null;
+  facebook: string | null;
+  pastor: string | null;
   tags: string[];
   sourceUrl: string;
   sourceLabel: string;
